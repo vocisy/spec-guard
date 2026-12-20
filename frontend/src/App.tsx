@@ -165,14 +165,9 @@ export function App() {
               </button>
 
               <div className="min-w-0">
-                <h1 className="m-0 text-[26px] sm:text-[28px] font-bold tracking-[-0.03em] leading-tight truncate">
+                <h1 className="m-0 text-[24px] sm:text-[28px] font-bold tracking-[-0.03em] leading-tight truncate">
                   {selectedProject ? selectedProject.name : 'SpecGuard'}
                 </h1>
-                {selectedProject?.description && (
-                  <p className="mt-1 mb-0 text-[15px] text-muted max-w-[70ch]">
-                    {selectedProject.description}
-                  </p>
-                )}
               </div>
             </div>
 
@@ -196,6 +191,12 @@ export function App() {
               </div>
             )}
           </div>
+
+          {selectedProject?.description && (
+            <p className="mt-2 mb-0 text-[15px] text-muted max-w-[70ch]">
+              {selectedProject.description}
+            </p>
+          )}
 
           {selectedProject && (
             <>

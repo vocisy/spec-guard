@@ -187,6 +187,7 @@ dialog.sg-dialog::backdrop {
   opacity: 0.9;
 }
 
+@layer components {
 .sg-input {
   width: 100%;
   padding: 0.5rem 0.75rem;
@@ -206,6 +207,7 @@ dialog.sg-dialog::backdrop {
 .sg-input:focus {
   border-color: var(--accent);
   outline: none;
+}
 }
 
 /* Segmented radio group for mode selection */
